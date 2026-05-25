@@ -1,0 +1,5 @@
+uploads/
+.env
+alembic.ini
+seed.py
+tests/
